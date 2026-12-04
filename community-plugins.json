@@ -78482,5 +78482,12 @@
     "author": "Dominik Bach",
     "description": "One current thread, his reply marked, and beside it the work that thread is about. A finding stays apart from that work. Other threads with the same person or the same channel are links. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mit-bach/slack-dashboard"
-  }
+  },
+  {
+  "id": "genmagic",
+  "name": "GenMagic",
+  "author": "GenMagic",
+  "description": "Generate images and short videos from a prompt and read notes aloud, with 60+ AI image models, 30+ video models and natural voices. Pay per use with a GenMagic account.",
+  "repo": "founden-bot/genmagic-obsidian"
+}
 ]
