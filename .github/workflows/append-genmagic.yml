@@ -1,0 +1,49 @@
+name: Append GenMagic Plugin
+
+on:
+  push:
+    branches:
+      - run-append
+
+permissions:
+  contents: write
+
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: add-genmagic
+          fetch-depth: 0
+      - name: Append GenMagic entry cleanly to community-plugins.json
+        run: |
+          python3 - <<'PYEOF'
+          import json
+          with open("community-plugins.json", "r", encoding="utf-8") as f:
+              text = f.read()
+          if '"id": "genmagic"' in text:
+              print("Already present")
+              raise SystemExit(0)
+          entry = '''  {
+            "id": "genmagic",
+            "name": "GenMagic",
+            "author": "GenMagic",
+            "description": "Generate images and short videos from a prompt and read notes aloud, with 60+ AI image models, 30+ video models and natural voices. Pay per use with a GenMagic account.",
+            "repo": "founden-bot/genmagic-obsidian"
+          }'''
+          # Preserve exact upstream formatting by inserting before the closing ]
+          idx = text.rfind("]")
+          before = text[:idx].rstrip()
+          new_text = before + ",\n" + entry + "\n]\n"
+          # Validate JSON
+          json.loads(new_text)
+          with open("community-plugins.json", "w", encoding="utf-8") as f:
+              f.write(new_text)
+          print("Updated community-plugins.json cleanly")
+          PYEOF
+          git config user.name "founden-bot"
+          git config user.email "founden-bot@users.noreply.github.com"
+          git add community-plugins.json
+          git diff --cached --quiet || git commit -m "Add GenMagic plugin"
+          git push origin add-genmagic
