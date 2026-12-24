@@ -84887,5 +84887,12 @@
     "author": "AlistairZhang",
     "description": "All-in-one toolkit for Chinese writing, with a persistent Feishu-style outline and right-click Chinese date/time insertion. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "alistairzhang/chinese-super-studio"
+  },
+  {
+    "id": "slashtype",
+    "name": "Slashtype",
+    "author": "Slashtype",
+    "description": "Expand /keyword text snippets in your notes and optionally sync one library across desktop, browser, and mobile.",
+    "repo": "founden-bot/slashtype-obsidian"
   }
 ]
