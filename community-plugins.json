@@ -85195,5 +85195,12 @@
     "author": "Paperwork Tools",
     "description": "Turn test questions written in a note into Word papers and answer keys. One student paper and its key are free. A license unlocks shuffled versions A to F. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ahulax/paper-sets"
+  },
+  {
+    "id": "yap-voice-dictation",
+    "name": "Yap",
+    "author": "Yap",
+    "description": "Local on-device voice dictation and vault audio transcription with custom words and note-title spelling. No API key or cloud upload.",
+    "repo": "founden-bot/yap-obsidian"
   }
 ]
