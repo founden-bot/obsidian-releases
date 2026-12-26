@@ -85426,5 +85426,12 @@
     "author": "Ruben nielsen",
     "description": "Set a scene behind your notes: 63 moving styles such as a black hole, a fjord or a town at night, or your own pictures and videos, all with their own sliders. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ruuuuuubi/vaultscape"
+  },
+  {
+    "id": "yapcam-teleprompter",
+    "name": "YapCam Teleprompter",
+    "author": "YapCam",
+    "description": "Read the note you are in from a teleprompter, see how long it takes out loud, and start from ready-made video scripts in six languages.",
+    "repo": "founden-bot/yapcam-obsidian"
   }
 ]
