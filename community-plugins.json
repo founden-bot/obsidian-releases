@@ -85510,5 +85510,12 @@
     "author": "lyons09",
     "description": "Non-invasive margin review for long notes: paragraph progress inheritance, inline marks and comments, floating note memo, and AI-ready feedback export. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "lyons09/obsidian-marginalia-review"
+  },
+  {
+    "id": "snapapp-markup",
+    "name": "SnapApp Markup",
+    "author": "SnapApp",
+    "description": "Annotate screenshots with numbered steps, arrows, callouts, spotlight, crop, and pixel-destroying Safe Redact locally inside your vault.",
+    "repo": "founden-bot/obsidian-snapapp-markup"
   }
 ]
