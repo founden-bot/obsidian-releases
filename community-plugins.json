@@ -85671,5 +85671,12 @@
     "author": "zhixing",
     "description": "小知 AI（可选）、日程与任务表格、结构化 Markdown、数据备份恢复、项目、速记及可选 CalDAV 双向同步。 - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "o00-00o/zhixing-workbench"
+  },
+  {
+    "id": "snapapp-markup",
+    "name": "SnapApp Markup",
+    "author": "SnapApp",
+    "description": "Annotate screenshots with numbered steps, arrows, callouts, spotlight, crop, and pixel-destroying Safe Redact locally inside your vault.",
+    "repo": "founden-bot/obsidian-snapapp-markup"
   }
 ]
